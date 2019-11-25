@@ -1,2 +1,2 @@
-* [Home](Home.md)
-* [Prototypen](Prototypes.md)
+* [Home](Home)
+* [Prototypen](Prototypes)
